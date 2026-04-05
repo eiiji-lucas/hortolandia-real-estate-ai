@@ -1,0 +1,17 @@
+pandas
+numpy
+sqlalchemy
+python-dotenv
+streamlit
+plotly
+scikit-learn
+joblib
+xgboost
+fastapi
+uvicorn
+folium
+requests
+beautifulsoup4
+lxml
+python-telegram-bot
+openpyxl
